@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dongba Culture Media | Global Mobile App & Game Solutions</title>
+    <meta name="description" content="Beijing Dongba Culture Media Co., Ltd. provides professional mobile application and game development, operation, and global publishing services.">
+    <meta name="keywords" content="Mobile App Development, Game Publishing, Global Operations, Tech Solutions, Dongba Culture">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Three.js for 3D effects -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+    <div id="three-canvas-container"></div> <!-- 确保此div位置正确 -->
+    <header class="navbar">
+        <div class="container">
+            <a href="/" class="logo">
+                <img src="svg/logo.svg" alt="Dongba Logo">
+                <span>Dongba</span>
+            </a>
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#story">Our Story</a>
+                <a href="#products">Products</a>
+                <a href="#services">Services</a>
+                <a href="#team">Team</a>
+                <a href="#values">Values</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Global Mobile App & Game Services</h1>
+                    <p>Empowering your digital vision with world-class technical research, operation management, and business interaction.</p>
+                    <div class="cta-group">
+                        <a href="#contact" class="btn btn-primary">Get Started</a>
+                        <a href="#products" class="btn btn-secondary">Our Products</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <!-- SVG Visual placeholder -->
+                    <img src="svg/hero-visual.svg" alt="Innovation Visual">
+                </div>
+            </div>
+        </section>
+
+        <section id="story" class="section brand-story-section">
+            <div class="container">
+                <div class="grid grid-2 align-center story-grid">
+                    <div class="story-content">
+                        <h2 class="section-title">Our Journey & Vision</h2>
+                        <p class="story-intro">Founded in Beijing's vibrant tech ecosystem, Dongba Culture Media emerged from a simple yet powerful vision: to bridge the gap between innovative mobile technologies and global market opportunities.</p>
+                        
+                        <div class="story-timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-year">2018</div>
+                                <div class="timeline-content">
+                                    <h4>The Beginning</h4>
+                                    <p>Our journey started with a small team of passionate developers and operators who recognized the untapped potential of Chinese mobile applications in international markets.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-year">2020</div>
+                                <div class="timeline-content">
+                                    <h4>Global Expansion</h4>
+                                    <p>We successfully launched our first 50 games across Southeast Asia, establishing our reputation for quality localization and cultural sensitivity.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-year">2022</div>
+                                <div class="timeline-content">
+                                    <h4>Innovation & Growth</h4>
+                                    <p>With the launch of our AI-powered analytics platform, we revolutionized how mobile businesses understand and engage their users globally.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-year">2023</div>
+                                <div class="timeline-content">
+                                    <h4>Industry Leadership</h4>
+                                    <p>Today, we proudly serve clients across 150+ countries, generating over $1 billion in revenue and empowering thousands of developers worldwide.</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="story-mission">
+                            <h3>Our Mission</h3>
+                            <p>To empower mobile innovators with world-class technical expertise, operational excellence, and global market access, creating meaningful digital experiences that transcend borders and cultures.</p>
+                        </div>
+                    </div>
+                    <div class="story-visual">
+                        <img src="svg/story-visual.svg" alt="Dongba Brand Story">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="section features-section">
+            <div class="container">
+                <h2 class="section-title text-center">Why Choose Dongba?</h2>
+                <div class="grid grid-2 features-grid">
+                    <div class="feature-item">
+                        <div class="feature-image">
+                            <img src="svg/feature-global.svg" alt="Global Reach">
+                        </div>
+                        <div class="feature-content">
+                            <h3>Global Market Expertise</h3>
+                            <p>Our team has successfully launched products in 150+ countries with deep understanding of local regulations, cultural preferences, and market dynamics.</p>
+                            <ul class="feature-bullets">
+                                <li>Localized marketing strategies</li>
+                                <li>Cross-cultural user experience design</li>
+                                <li>Regional compliance expertise</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="feature-item reverse">
+                        <div class="feature-image">
+                            <img src="svg/feature-tech.svg" alt="Advanced Technology">
+                        </div>
+                        <div class="feature-content">
+                            <h3>Cutting-Edge Technology Stack</h3>
+                            <p>We leverage the latest technologies including AI/ML, blockchain, and cloud-native architectures to build scalable, secure, and future-proof solutions.</p>
+                            <ul class="feature-bullets">
+                                <li>AI-powered analytics and optimization</li>
+                                <li>Microservices architecture</li>
+                                <li>Real-time data processing</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <div class="feature-image">
+                            <img src="svg/feature-support.svg" alt="24/7 Support">
+                        </div>
+                        <div class="feature-content">
+                            <h3>Dedicated Support & Operations</h3>
+                            <p>Round-the-clock monitoring, proactive issue resolution, and dedicated account management ensure your success at every stage.</p>
+                            <ul class="feature-bullets">
+                                <li>24/7 technical support</li>
+                                <li>Proactive performance monitoring</li>
+                                <li>Dedicated success managers</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="feature-item reverse">
+                        <div class="feature-image">
+                            <img src="svg/feature-results.svg" alt="Proven Results">
+                        </div>
+                        <div class="feature-content">
+                            <h3>Proven Track Record</h3>
+                            <p>With 500+ successful launches and $1B+ in generated revenue, our results speak louder than words.</p>
+                            <ul class="feature-bullets">
+                                <li>98% client retention rate</li>
+                                <li>Average 300% ROI improvement</li>
+                                <li>Industry-leading user engagement</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="stats" class="section bg-light stats-section">
+            <div class="container">
+                <h2 class="section-title text-center">Our Impact & Achievements</h2>
+                <div class="grid grid-4 stats-grid">
+                    <div class="stat-card" data-stat="games">
+                        <div class="stat-icon">
+                            <img src="svg/icon-games.svg" alt="Games Published">
+                        </div>
+                        <div class="stat-number" data-count="500">500+</div>
+                        <div class="stat-label">Games Published</div>
+                        <div class="stat-detail">Across 150+ global markets</div>
+                    </div>
+                    <div class="stat-card" data-stat="users">
+                        <div class="stat-icon">
+                            <img src="svg/icon-users.svg" alt="Active Users">
+                        </div>
+                        <div class="stat-number" data-count="10000000">10M+</div>
+                        <div class="stat-label">Active Users</div>
+                        <div class="stat-detail">Monthly active users worldwide</div>
+                    </div>
+                    <div class="stat-card" data-stat="markets">
+                        <div class="stat-icon">
+                            <img src="svg/icon-markets.svg" alt="Global Markets">
+                        </div>
+                        <div class="stat-number" data-count="150">150+</div>
+                        <div class="stat-label">Global Markets</div>
+                        <div class="stat-detail">Including EU, APAC, and Americas</div>
+                    </div>
+                    <div class="stat-card" data-stat="revenue">
+                        <div class="stat-icon">
+                            <img src="svg/icon-revenue.svg" alt="Revenue Generated">
+                        </div>
+                        <div class="stat-number" data-count="1000000000">$1B+</div>
+                        <div class="stat-label">Revenue Generated</div>
+                        <div class="stat-detail">Cumulative revenue for partners</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="products" class="section bg-light">
+            <div class="container">
+                <h2 class="section-title text-center">Our Flagship Products</h2>
+                <div class="grid grid-3">
+                    <div class="card card-hover product-card" data-product="publishing">
+                        <div class="card-icon">
+                            <img src="svg/icon-dev.svg" alt="Game Platform">
+                        </div>
+                        <h3>Global Game Publishing Platform</h3>
+                        <p>Comprehensive solution for game developers to publish, operate, and monetize their games across global markets with localized strategies.</p>
+                        <ul class="product-features">
+                            <li>Multi-platform distribution (iOS, Android, Web)</li>
+                            <li>Localized marketing campaigns</li>
+                            <li>Real-time analytics dashboard</li>
+                            <li>Automated compliance checking</li>
+                        </ul>
+                        <div class="product-badge">Enterprise Ready</div>
+                    </div>
+                    <div class="card card-hover product-card" data-product="appsuite">
+                        <div class="card-icon">
+                            <img src="svg/icon-ops.svg" alt="App Suite">
+                        </div>
+                        <h3>Mobile App Suite</h3>
+                        <p>End-to-end mobile application development and management platform featuring advanced analytics, user engagement tools, and revenue optimization.</p>
+                        <ul class="product-features">
+                            <li>Cross-platform development framework</li>
+                            <li>AI-powered user segmentation</li>
+                            <li>Push notification automation</li>
+                            <li>Revenue optimization engine</li>
+                        </ul>
+                        <div class="product-badge">Developer Friendly</div>
+                    </div>
+                    <div class="card card-hover product-card" data-product="analytics">
+                        <div class="card-icon">
+                            <img src="svg/icon-self.svg" alt="AI Tools">
+                        </div>
+                        <h3>AI-Powered Analytics Suite</h3>
+                        <p>Intelligent data analytics platform that provides actionable insights, predictive modeling, and automated optimization for mobile businesses.</p>
+                        <ul class="product-features">
+                            <li>Predictive user behavior modeling</li>
+                            <li>Automated A/B testing</li>
+                            <li>Churn prediction & prevention</li>
+                            <li>ROI optimization algorithms</li>
+                        </ul>
+                        <div class="product-badge">AI Enhanced</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="section">
+            <div class="container">
+                <h2 class="section-title text-center">Our Business Models</h2>
+                <div class="grid grid-3">
+                    <div class="card card-hover service-card" data-service="proxy">
+                        <div class="card-icon">
+                            <img src="svg/icon-ops.svg" alt="Operations">
+                        </div>
+                        <h3>Project Proxy Operations</h3>
+                        <p>End-to-end management of your mobile projects, leveraging our global expertise to maximize reach and ROI.</p>
+                        <div class="service-process">
+                            <span class="process-step">Planning → Execution → Optimization</span>
+                        </div>
+                        <div class="service-metrics">
+                            <span>Avg. 300% ROI improvement</span>
+                        </div>
+                    </div>
+                    <div class="card card-hover service-card" data-service="custom">
+                        <div class="card-icon">
+                            <img src="svg/icon-dev.svg" alt="Development">
+                        </div>
+                        <h3>Custom R&D Services</h3>
+                        <p>High-quality technical research and development tailored to your specific business requirements.</p>
+                        <div class="service-process">
+                            <span class="process-step">Analysis → Development → Deployment</span>
+                        </div>
+                        <div class="service-metrics">
+                            <span>98% client satisfaction rate</span>
+                        </div>
+                    </div>
+                    <div class="card card-hover service-card" data-service="self">
+                        <div class="card-icon">
+                            <img src="svg/icon-self.svg" alt="Self-developed">
+                        </div>
+                        <h3>Self-developed Operations</h3>
+                        <p>Innovative internal projects focusing on high-value features, VIP systems, and optimized monetization.</p>
+                        <div class="service-process">
+                            <span class="process-step">Innovation → Testing → Scaling</span>
+                        </div>
+                        <div class="service-metrics">
+                            <span>$500M+ generated revenue</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="team" class="section bg-light">
+            <div class="container">
+                <div class="grid grid-2 align-center">
+                    <div>
+                        <h2 class="section-title">World-Class Expertise</h2>
+                        <p>Our team consists of industry veterans from global tech giants including <strong>Google, Alibaba, ByteDance, IBM, and Huawei</strong>.</p>
+                        <p>We combine deep technical knowledge with extensive operational experience to deliver excellence at every level.</p>
+                        <ul class="feature-list">
+                            <li>Technical R&D Center</li>
+                            <li>Operation Management Center</li>
+                            <li>Business Interaction Center</li>
+                        </ul>
+                    </div>
+                    <div class="team-visual">
+                        <img src="svg/team-visual.svg" alt="Expert Team">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="clients" class="section">
+            <div class="container">
+                <h2 class="section-title text-center">Trusted by Industry Leaders</h2>
+                <div class="grid grid-6 client-logos">
+                    <div class="client-logo">
+                        <div class="logo-placeholder">Google</div>
+                    </div>
+                    <div class="client-logo">
+                        <div class="logo-placeholder">Apple</div>
+                    </div>
+                    <div class="client-logo">
+                        <div class="logo-placeholder">Microsoft</div>
+                    </div>
+                    <div class="client-logo">
+                        <div class="logo-placeholder">Amazon</div>
+                    </div>
+                    <div class="client-logo">
+                        <div class="logo-placeholder">Meta</div>
+                    </div>
+                    <div class="client-logo">
+                        <div class="logo-placeholder">Tencent</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonials" class="section bg-light">
+            <div class="container">
+                <h2 class="section-title text-center">What Our Clients Say</h2>
+                <div class="grid grid-3">
+                    <div class="testimonial-card card-hover">
+                        <div class="testimonial-content">
+                            <p>"Dongba's global publishing platform helped us reach 50+ markets with localized strategies that drove 300% revenue growth."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-name">Sarah Chen</div>
+                            <div class="author-title">CEO, GameStudio Inc.</div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card card-hover">
+                        <div class="testimonial-content">
+                            <p>"Their AI-powered analytics suite provided actionable insights that optimized our user retention by 45% in just 3 months."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-name">Michael Rodriguez</div>
+                            <div class="author-title">CTO, MobileTech Solutions</div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card card-hover">
+                        <div class="testimonial-content">
+                            <p>"The end-to-end mobile app development platform exceeded our expectations in both quality and time-to-market."</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <div class="author-name">Emma Wilson</div>
+                            <div class="author-title">Product Director, AppWorks</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="values" class="section">
+            <div class="container">
+                <h2 class="section-title text-center">Our Core Values</h2>
+                <div class="grid grid-3">
+                    <div class="card card-hover">
+                        <div class="card-icon">
+                            <img src="svg/icon-dev.svg" alt="Innovation">
+                        </div>
+                        <h3>Innovation Excellence</h3>
+                        <p>We push the boundaries of technology and creativity to deliver cutting-edge solutions that redefine industry standards.</p>
+                    </div>
+                    <div class="card card-hover">
+                        <div class="card-icon">
+                            <img src="svg/icon-ops.svg" alt="Integrity">
+                        </div>
+                        <h3>Integrity & Trust</h3>
+                        <p>Building lasting partnerships through transparency, honesty, and unwavering commitment to our clients' success.</p>
+                    </div>
+                    <div class="card card-hover">
+                        <div class="card-icon">
+                            <img src="svg/icon-self.svg" alt="Global Impact">
+                        </div>
+                        <h3>Global Impact</h3>
+                        <p>Creating meaningful connections across cultures and markets, empowering businesses to thrive in the global digital landscape.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="contact-box">
+                    <h2 class="section-title text-center">Contact Us</h2>
+                    <div class="grid grid-2">
+                        <div class="contact-info">
+                            <h3>Beijing Dongba Culture Media Co., Ltd.</h3>
+                            <p><strong>Address:</strong> Room 110-4852, Building 1, Xiwengzhuang Town Government, No. 66 Huanhu Road, Miyun District, Beijing</p>
+                            <p><strong>Business:</strong> <a href="mailto:liuyanhui@dongba-bj.com">liuyanhui@dongba-bj.com</a></p>
+                            <p><strong>Support:</strong> <a href="mailto:support@dongba-bj.com">support@dongba-bj.com</a></p>
+                            <p><strong>Website:</strong> <a href="https://dongba-bj.com">dongba-bj.com</a></p>
+                        </div>
+                        <div class="contact-form-placeholder">
+                            <!-- Stripe-style form appearance -->
+                            <div class="form-card">
+                                <p>Ready to scale your mobile business? Reach out to our team of experts today.</p>
+                                <a href="mailto:liuyanhui@dongba-bj.com" class="btn btn-primary full-width">Send an Email</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2023 Beijing Dongba Culture Media Co., Ltd. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="privacy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

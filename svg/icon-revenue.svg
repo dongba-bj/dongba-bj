@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24">
+  <defs>
+    <linearGradient id="revenueGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#feca57" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#ff9ff3" stop-opacity="1"/>
+    </linearGradient>
+    <filter id="revenueGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="1" result="blur"/>
+      <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0.99 0 0 0 0 0.62 0 0 0 0 0.34 0 0 0 1 0" result="glow"/>
+      <feMerge>
+        <feMergeNode in="glow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <line x1="12" y1="19" x2="12" y2="5" stroke="url(#revenueGradient)" stroke-width="3" stroke-linecap="round" filter="url(#revenueGlow)"/>
+  <polyline points="5 12 12 5 19 12" fill="none" stroke="url(#revenueGradient)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" filter="url(#revenueGlow)"/>
+</svg>
